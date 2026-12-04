@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "793059588874",
+    "project_id": "gen-lang-client-0760621567",
+    "storage_bucket": "gen-lang-client-0760621567.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "REPLACE_WITH_ANDROID_APP_ID_FROM_FIREBASE_CONSOLE",
+        "android_client_info": {
+          "package_name": "com.aayushai.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "REPLACE_WITH_DOWNLOADED_GOOGLE_SERVICES_KEY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

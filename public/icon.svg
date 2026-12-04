@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bgPrism" x1="32" y1="32" x2="480" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#191130"/>
+      <stop offset="100%" stop-color="#07050D"/>
+    </linearGradient>
+    <linearGradient id="aayushPrism" x1="96" y1="84" x2="416" y2="428" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E9D5FF"/>
+      <stop offset="48%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="ringPrism" x1="16" y1="16" x2="496" y2="496" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="120" fill="url(#bgPrism)"/>
+  <rect x="18" y="18" width="476" height="476" rx="102" stroke="url(#ringPrism)" stroke-width="8"/>
+  <path d="M256 92L400 392H332L256 228L180 392H112L256 92Z" fill="url(#aayushPrism)"/>
+  <path d="M196 318H316" stroke="#F8FAFC" stroke-width="24" stroke-linecap="round"/>
+  <path d="M256 128L272 162L306 178L272 194L256 228L240 194L206 178L240 162L256 128Z" fill="#F8FAFC"/>
+</svg>

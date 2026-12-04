@@ -1,0 +1,6 @@
+{
+  "name": "AAYUSH AI",
+  "description": "AAYUSH AI — Complete Free-First AI Super Platform with real-time Gemini AI Chat, Live Voice, AI Video Call, Image/Video/Audio Studios, Web Research, Coding Studio, Document Studio, Learning Hub, Custom Assistants, and Owner Admin Console.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

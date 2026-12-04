@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AAYUSH AI</string>
+    <string name="voice_service_channel_name">AAYUSH AI Live Audio</string>
+    <string name="voice_service_notification_title">AAYUSH AI Active</string>
+    <string name="voice_service_notification_text">Real-time AI voice &amp; video call ready</string>
+</resources>

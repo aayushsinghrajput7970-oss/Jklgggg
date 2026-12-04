@@ -1,0 +1,43 @@
+# AAYUSH AI — Netlify Static SPA & Security Configuration
+# Note: Netlify serves only the built static frontend (dist/).
+# Deploy the Express + WebSocket backend (server.ts) separately on Cloud Run / Node.js,
+# and set VITE_API_BASE_URL in Netlify Site Settings -> Environment Variables.
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Optional: if you prefer same-origin /api/* proxying through Netlify, uncomment and replace YOUR_BACKEND_HOST:
+# [[redirects]]
+#   from = "/api/*"
+#   to = "https://YOUR_BACKEND_HOST/api/:splat"
+#   status = 200
+#   force = true
+
+# SPA client-side routing fallback (prevents 404 on refresh for /chat, /voice, /creator, etc.)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache, no-store, must-revalidate"
+
+[[headers]]
+  for = "/manifest.webmanifest"
+  [headers.values]
+    Cache-Control = "no-cache, no-store, must-revalidate"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "SAMEORIGIN"
+    Referrer-Policy = "strict-origin-when-cross-origin"
